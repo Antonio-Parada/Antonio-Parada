@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 186" width="100%" height="186" role="img" aria-label="Commit velocity chart: 7056 commits for a minor bump">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <defs>
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff9000" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ff9000" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="184" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+  <text x="24" y="30" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="900" fill="#ff9000">COMMIT VELOCITY // v1.0.0 → v1.1.0 (MINOR BUMP)</text>
+  <text x="976" y="30" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#db2777">7,056 COMMITS · +0 REAL FEATURES</text>
+
+  <!-- Gridlines -->
+  <line x1="24" y1="62" x2="976" y2="62" stroke="#e2e8f0" stroke-dasharray="4 4"/>
+  <line x1="24" y1="104" x2="976" y2="104" stroke="#e2e8f0" stroke-dasharray="4 4"/>
+  <line x1="24" y1="146" x2="976" y2="146" stroke="#e2e8f0"/>
+
+  <!-- Flatline then absurd rocket spike -->
+  <path d="M 30 144 L 180 143 L 340 144 L 500 142 L 660 143 L 780 140 L 850 112 L 905 56 L 960 48 L 960 146 L 30 146 Z" fill="url(#areaGrad)"/>
+  <polyline points="30,144 180,143 340,144 500,142 660,143 780,140 850,112 905,56 960,48" fill="none" stroke="#ff9000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Pulsing peak dot -->
+  <circle cx="960" cy="48" r="6" fill="#db2777">
+    <animate attributeName="r" values="5;9;5" dur="1.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.4;1" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="960" cy="48" r="3.5" fill="#0f172a"/>
+
+  <g font-family="ui-monospace, monospace" font-size="11" fill="#475569">
+    <text x="30" y="168">v1.0.0 (initial typo)</text>
+    <text x="480" y="168" text-anchor="middle">6,999 README tweaks</text>
+    <text x="960" y="168" text-anchor="end" fill="#b45309">v1.1.0 (HEAD · 7,056)</text>
+  </g>
+</svg>

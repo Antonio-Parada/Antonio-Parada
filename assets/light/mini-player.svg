@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 44" width="100%" height="44" role="img" aria-label="Mini now playing bar stuck at 00:14">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <rect x="1" y="1" width="998" height="42" rx="10" fill="#fff7ed" stroke="#ff9000" stroke-opacity="0.7" stroke-width="1.3"/>
+  <circle cx="24" cy="22" r="6" fill="#ff9000">
+    <animate attributeName="opacity" values="1;0.25;1" dur="0.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="42" y="26" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#0f172a">♫ STILL PLAYING: 15_laws_vip_lounge_FINAL_BROKEN.mp3</text>
+  <text x="640" y="26" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#db2777">00:14 / 03:15 (STUCK)</text>
+  <rect x="830" y="11" width="150" height="22" rx="5" fill="#ff9000"/>
+  <text x="905" y="26" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="10.5" font-weight="900" fill="#000000">LOOP: INFINITE 🔁</text>
+</svg>

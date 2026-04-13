@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 218" width="100%" height="218" role="img" aria-labelledby="term-title">
+  <title id="term-title">Pen15 terminal loop preview</title>
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <rect x="1" y="1" width="998" height="216" rx="12" fill="#070407" stroke="#ff9000" stroke-opacity="0.65" stroke-width="1.4"/>
+  <rect x="1" y="1" width="998" height="34" rx="12" fill="#180c18"/>
+  <circle cx="22" cy="18" r="5" fill="#ff9000"/>
+  <circle cx="40" cy="18" r="5" fill="#ff2a85"/>
+  <circle cx="58" cy="18" r="5" fill="#ffd166"/>
+  <text x="500" y="22" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#a3a3a3">antonio@la: ~/pen15 — bash → python3 → stdout</text>
+  <rect x="862" y="8" width="120" height="20" rx="5" fill="#ff9000"/>
+  <text x="922" y="22" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="10" font-weight="900" fill="#000000">STDOUT: 60FPS</text>
+
+  <!-- Gutter divider -->
+  <line x1="56" y1="36" x2="56" y2="216" stroke="#2c1a2c" stroke-width="1"/>
+  <g font-family="ui-monospace, monospace" font-size="12" fill="#525252" text-anchor="end">
+    <text x="46" y="64">01</text>
+    <text x="46" y="88">02</text>
+    <text x="46" y="110">03</text>
+    <text x="46" y="132">04</text>
+    <text x="46" y="156">05</text>
+    <text x="46" y="178">06</text>
+  </g>
+
+  <g font-family="ui-monospace, monospace" font-size="13">
+    <text x="72" y="64" font-weight="700" fill="#ff9000">$ ./pen15.sh hard | head -n 6</text>
+    <text x="72" y="88" font-weight="700" fill="#ffffff"># pen15 — The 15 Laws of Penetration (Testing Safety)</text>
+    <text x="72" y="110" fill="#a3a3a3">&gt; A 15-gate human safety interlock concept for high-consequence terminals.</text>
+    <text x="72" y="132" fill="#a3a3a3">&gt; No scripts. No payloads. Just a markdown file &amp; a 3-line bash wrapper.</text>
+    <text x="72" y="156" fill="#ffd166">mode: [ soft ] dry-run / 0 of 15 laws — never executes</text>
+    <text x="72" y="178" font-weight="700" fill="#ff2a85">mode: [ hard ] 15 explicit flags + interactive TTY + 15x "yes"</text>
+  </g>
+  <rect x="72" y="190" width="9" height="14" fill="#ff9000">
+    <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+  </rect>
+</svg>

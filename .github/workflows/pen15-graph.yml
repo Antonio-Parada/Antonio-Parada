@@ -1,0 +1,41 @@
+name: PEN15 Contribution Graph Painter
+
+on:
+  schedule:
+    - cron: "15 12 * * *"
+  workflow_dispatch:
+    inputs:
+      total:
+        description: "Target total commits across PEN15 pixels"
+        required: false
+        default: "9000"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pen15-graph
+  cancel-in-progress: false
+
+jobs:
+  paint-pen15:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Paint PEN15 pixels (idempotent fast-import)
+        run: |
+          python3 scripts/paint_pen15.py --preview
+          python3 scripts/paint_pen15.py --total "${{ inputs.total || '9000' }}"
+
+      - name: Push updated graph commits
+        run: |
+          if [ "$(git rev-list --count origin/main..HEAD)" -gt 0 ]; then
+            git push origin HEAD:main
+          else
+            echo "PEN15 graph already up to date."
+          fi

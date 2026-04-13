@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 228" width="100%" height="228" role="img" aria-labelledby="modes-title">
+  <title id="modes-title">Pen15 Soft Mode vs Hard Mode comparison</title>
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <!-- SOFT MODE -->
+  <g>
+    <rect x="6" y="8" width="482" height="212" rx="12" fill="#0d060d" stroke="#2c1a2c" stroke-width="1.8"/>
+    <rect x="6" y="8" width="482" height="6" rx="3" fill="#ffffff"/>
+    <rect x="24" y="28" width="112" height="24" rx="5" fill="#222222" stroke="#ffffff" stroke-width="1"/>
+    <text x="80" y="44" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="900" fill="#ffffff">SOFT MODE</text>
+    <text x="468" y="44" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#a3a3a3">RISK: 0.0%</text>
+    <text x="24" y="84" font-family="ui-sans-serif, sans-serif" font-size="21" font-weight="900" fill="#ffffff">0 / 15 LAWS · DRY-RUN PIPE</text>
+    <text x="24" y="112" font-family="ui-monospace, monospace" font-size="13" fill="#a3a3a3">• Never executes against live targets</text>
+    <text x="24" y="134" font-family="ui-monospace, monospace" font-size="13" fill="#a3a3a3">• Prints pen15.md once cleanly to stdout</text>
+    <text x="24" y="156" font-family="ui-monospace, monospace" font-size="13" fill="#a3a3a3">• Safe even when I forget how bash works</text>
+    <rect x="24" y="174" width="446" height="30" rx="6" fill="#000000" stroke="#2c1a2c"/>
+    <text x="38" y="193" font-family="ui-monospace, monospace" font-size="12" fill="#ffffff">$ ./pen15.sh soft | cat</text>
+  </g>
+
+  <!-- HARD MODE -->
+  <g>
+    <rect x="512" y="8" width="482" height="212" rx="12" fill="#0d060d" stroke="#ff9000" stroke-width="1.8"/>
+    <rect x="512" y="8" width="482" height="6" rx="3" fill="#ff9000"/>
+    <rect x="530" y="28" width="112" height="24" rx="5" fill="#ff9000"/>
+    <text x="586" y="44" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="900" fill="#000000">HARD MODE</text>
+    <text x="974" y="44" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" font-weight="900" fill="#ff2a85">LOOP: INFINITE</text>
+    <text x="530" y="84" font-family="ui-sans-serif, sans-serif" font-size="21" font-weight="900" fill="#ffffff">15 / 15 LAWS · MATRIX LOOP</text>
+    <text x="530" y="112" font-family="ui-monospace, monospace" font-size="13" fill="#a3a3a3">• 15 explicit flags + interactive human TTY</text>
+    <text x="530" y="134" font-family="ui-monospace, monospace" font-size="13" fill="#a3a3a3">• 15 consecutive human "yes" confirmations</text>
+    <text x="530" y="156" font-family="ui-monospace, monospace" font-size="13" fill="#a3a3a3">• Streams pen15.md in an endless terminal loop</text>
+    <rect x="530" y="174" width="446" height="30" rx="6" fill="#000000" stroke="#ff9000"/>
+    <text x="544" y="193" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#ff9000">$ ./pen15.sh hard  # Ctrl-C to escape</text>
+  </g>
+</svg>

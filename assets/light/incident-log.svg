@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 166" width="100%" height="166" role="img" aria-label="Live satirical incident log">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <rect x="1" y="1" width="998" height="164" rx="12" fill="#fffaf5" stroke="#e2e8f0" stroke-width="1.4"/>
+  <text x="24" y="28" font-family="ui-sans-serif, sans-serif" font-size="12.5" font-weight="900" fill="#db2777">INCIDENT LOG // LA OPERATIONS</text>
+  <text x="976" y="28" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#475569">HTTP 418 · I'M A TEAPOT</text>
+  <line x1="24" y1="38" x2="976" y2="38" stroke="#e2e8f0"/>
+  <g font-family="ui-monospace, monospace" font-size="12.5">
+    <text x="24" y="64" fill="#ff9000">[00:14:01] [WARN]</text><text x="176" y="64" fill="#0f172a">Vinyl needle skipped backward again — groove damaged beyond repair</text>
+    <text x="24" y="90" fill="#db2777">[00:14:02] [ERR ]</text><text x="176" y="90" fill="#0f172a">User attempted :wq in Vim; accidentally opened 3 splits and panicked</text>
+    <text x="24" y="116" fill="#b45309">[00:14:03] [INFO]</text><text x="176" y="116" fill="#0f172a">Centered a div by accident — immediately reverted to preserve brand</text>
+    <text x="24" y="142" fill="#16a34a">[00:14:04] [ OK ]</text><text x="176" y="142" fill="#0f172a">pen15.sh soft printed pen15.md cleanly (0/15 gates executed)</text>
+  </g>
+</svg>

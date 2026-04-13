@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 218" width="100%" height="218" role="img" aria-labelledby="skills-title">
+  <title id="skills-title">Weak Tech Skills Percentile Chart</title>
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <rect x="1" y="1" width="998" height="216" rx="12" fill="#0d060d" stroke="#ff2a85" stroke-opacity="0.5" stroke-width="1.4"/>
+  <line x1="310" y1="20" x2="310" y2="188" stroke="#2c1a2c" stroke-dasharray="4 4"/><text x="310" y="204" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#a3a3a3">0%</text><line x1="570" y1="20" x2="570" y2="188" stroke="#2c1a2c" stroke-dasharray="4 4"/><text x="570" y="204" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#a3a3a3">50%</text><line x1="830" y1="20" x2="830" y2="188" stroke="#2c1a2c" stroke-dasharray="4 4"/><text x="830" y="204" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#a3a3a3">100%</text>
+    <text x="24" y="40" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#ffffff">CENTERING A DIV IN CSS</text>
+    <rect x="310" y="28" width="520" height="16" rx="8" fill="#1f111f"/>
+    <rect x="310" y="28" width="20" height="16" rx="8" fill="#ff2a85">
+      <animate attributeName="width" from="8" to="20" dur="1.4s" fill="freeze"/>
+    </rect>
+    <text x="844" y="40" font-family="ui-monospace, monospace" font-size="12" font-weight="900" fill="#ff2a85">4%</text>
+    <rect x="890" y="26" width="88" height="20" rx="5" fill="#1a0b1a" stroke="#ff2a85" stroke-width="1"/>
+    <text x="934" y="40" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="9.5" font-weight="900" fill="#ff2a85">CRITICAL</text>
+    <text x="24" y="82" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#ffffff">EXITING VIM WITHOUT REBOOTING</text>
+    <rect x="310" y="70" width="520" height="16" rx="8" fill="#1f111f"/>
+    <rect x="310" y="70" width="14" height="16" rx="8" fill="#ff9000">
+      <animate attributeName="width" from="8" to="14" dur="1.4s" fill="freeze"/>
+    </rect>
+    <text x="844" y="82" font-family="ui-monospace, monospace" font-size="12" font-weight="900" fill="#ff9000">2%</text>
+    <rect x="890" y="68" width="88" height="20" rx="5" fill="#1a0b1a" stroke="#ff9000" stroke-width="1"/>
+    <text x="934" y="82" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="9.5" font-weight="900" fill="#ff9000">HOPELESS</text>
+    <text x="24" y="124" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#ffffff">KNOWING WHAT DOCKER ACTUALLY DOES</text>
+    <rect x="310" y="112" width="520" height="16" rx="8" fill="#1f111f"/>
+    <rect x="310" y="112" width="46" height="16" rx="8" fill="#ffd166">
+      <animate attributeName="width" from="8" to="46" dur="1.4s" fill="freeze"/>
+    </rect>
+    <text x="844" y="124" font-family="ui-monospace, monospace" font-size="12" font-weight="900" fill="#ffd166">9%</text>
+    <rect x="890" y="110" width="88" height="20" rx="5" fill="#1a0b1a" stroke="#ffd166" stroke-width="1"/>
+    <text x="934" y="124" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="9.5" font-weight="900" fill="#ffd166">SUSPICIOUS</text>
+    <text x="24" y="166" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#ffffff">PRINTING MARKDOWN IN PYTHON</text>
+    <rect x="310" y="154" width="520" height="16" rx="8" fill="#1f111f"/>
+    <rect x="310" y="154" width="514" height="16" rx="8" fill="#ff9000">
+      <animate attributeName="width" from="8" to="514" dur="1.4s" fill="freeze"/>
+    </rect>
+    <text x="844" y="166" font-family="ui-monospace, monospace" font-size="12" font-weight="900" fill="#ff9000">99%</text>
+    <rect x="890" y="152" width="88" height="20" rx="5" fill="#1a0b1a" stroke="#ff9000" stroke-width="1"/>
+    <text x="934" y="166" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="9.5" font-weight="900" fill="#ff9000">WORLD CLASS</text>
+</svg>

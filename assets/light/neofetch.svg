@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 224" width="100%" height="224" role="img" aria-label="Neofetch parody system card for antonio@la">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <rect x="1" y="1" width="998" height="222" rx="12" fill="#ffffff" stroke="#ff9000" stroke-opacity="0.55" stroke-width="1.4"/>
+
+  <!-- Left geometric P15 emblem -->
+  <rect x="34" y="28" width="220" height="168" rx="14" fill="#fff7ed" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="144" y="106" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="56" font-weight="900" fill="#0f172a">Pen</text>
+  <rect x="92" y="120" width="104" height="46" rx="8" fill="#ff9000"/>
+  <text x="144" y="155" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="36" font-weight="900" fill="#000000">15</text>
+
+  <!-- Right neofetch key-values -->
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">
+    <text x="288" y="42" font-weight="900" fill="#ff9000">antonio</text>
+    <text x="344" y="42" fill="#475569">@</text>
+    <text x="356" y="42" font-weight="900" fill="#db2777">la</text>
+    <text x="288" y="58" fill="#e2e8f0">────────────────────────────────────────────────────────────</text>
+
+    <text x="288" y="80" font-weight="800" fill="#ff9000">OS:</text>
+    <text x="386" y="80" fill="#0f172a">Guessing Linux (rolling, mostly breaking)</text>
+
+    <text x="288" y="102" font-weight="800" fill="#ff9000">Host:</text>
+    <text x="386" y="102" fill="#0f172a">LA VIP Lounge · 0% Cloud · 100% Vibes</text>
+
+    <text x="288" y="124" font-weight="800" fill="#ff9000">Shell:</text>
+    <text x="386" y="124" fill="#0f172a">pen15.sh → pen15.py → stdout</text>
+
+    <text x="288" y="146" font-weight="800" fill="#ff9000">Editor:</text>
+    <text x="386" y="146" fill="#db2777">vim (involuntarily since 2023)</text>
+
+    <text x="288" y="168" font-weight="800" fill="#ff9000">Theme:</text>
+    <text x="386" y="168" fill="#b45309">Hub-VIP [Black / #ff9000 / Neon Pink]</text>
+
+    <!-- Color palette swatches -->
+    <rect x="288" y="182" width="30" height="16" rx="3" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="324" y="182" width="30" height="16" rx="3" fill="#ff9000"/>
+    <rect x="360" y="182" width="30" height="16" rx="3" fill="#db2777"/>
+    <rect x="396" y="182" width="30" height="16" rx="3" fill="#b45309"/>
+    <rect x="432" y="182" width="30" height="16" rx="3" fill="#ffffff"/>
+  </g>
+</svg>

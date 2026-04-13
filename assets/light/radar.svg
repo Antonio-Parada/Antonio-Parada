@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 246" width="100%" height="246" role="img" aria-label="Hilariously lopsided 5-axis skill radar chart">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <rect x="1" y="1" width="998" height="244" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+  <polygon points="240.0,99.6 267.0,119.2 256.7,151.0 223.3,151.0 213.0,119.2" fill="none" stroke="#e2e8f0" stroke-width="1"/><polygon points="240.0,71.2 294.0,110.5 273.4,173.9 206.6,173.9 186.0,110.5" fill="none" stroke="#e2e8f0" stroke-width="1"/><polygon points="240.0,42.0 321.8,101.4 290.5,197.6 189.5,197.6 158.2,101.4" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="240" y1="128" x2="240.0" y2="42.0" stroke="#e2e8f0" stroke-width="1"/><line x1="240" y1="128" x2="321.8" y2="101.4" stroke="#e2e8f0" stroke-width="1"/><line x1="240" y1="128" x2="290.5" y2="197.6" stroke="#e2e8f0" stroke-width="1"/><line x1="240" y1="128" x2="189.5" y2="197.6" stroke="#e2e8f0" stroke-width="1"/><line x1="240" y1="128" x2="158.2" y2="101.4" stroke="#e2e8f0" stroke-width="1"/>
+  <polygon points="240.0,42.9 246.5,125.9 243.0,132.2 233.4,137.0 225.3,123.2" fill="#ff9000" fill-opacity="0.35" stroke="#ff9000" stroke-width="2.2">
+    <animate attributeName="fill-opacity" values="0.25;0.5;0.25" dur="2.6s" repeatCount="indefinite"/>
+  </polygon>
+  <circle cx="240" cy="42.9" r="5" fill="#db2777">
+    <animate attributeName="r" values="4;7;4" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="240.0" y="24.0" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#ff9000">PRINTING MD (99%)</text><text x="342.7" y="95.9" text-anchor="start" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#475569">CSS (4%)</text><text x="303.5" y="212.1" text-anchor="start" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#475569">VIM (2%)</text><text x="176.5" y="212.1" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#475569">DOCKER (9%)</text><text x="137.3" y="95.9" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#475569">BASH (14%)</text>
+
+  <!-- Right-side diagnostic readout -->
+  <line x1="485" y1="24" x2="485" y2="222" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="515" y="46" font-family="ui-sans-serif, sans-serif" font-size="14" font-weight="900" fill="#ff9000">SKILL RADAR DIAGNOSTIC // LA</text>
+  <text x="515" y="76" font-family="ui-monospace, monospace" font-size="12.5" fill="#0f172a">• Primary Specialization: printing markdown to stdout</text>
+  <text x="515" y="102" font-family="ui-monospace, monospace" font-size="12.5" fill="#475569">• Secondary Skill: adding !important until CSS moves</text>
+  <text x="515" y="128" font-family="ui-monospace, monospace" font-size="12.5" fill="#475569">• Emergency Exit Strategy: holding power button 5s</text>
+  <text x="515" y="154" font-family="ui-monospace, monospace" font-size="12.5" fill="#b45309">• Confidence Level: 110% (despite 4% CSS score)</text>
+  <rect x="515" y="176" width="452" height="36" rx="8" fill="#fdf2f8" stroke="#db2777" stroke-width="1.2"/>
+  <text x="741" y="199" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#db2777">VERDICT: DO NOT GIVE PRODUCTION SSH ACCESS</text>
+</svg>

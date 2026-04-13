@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 170" width="100%" height="170" role="img" aria-label="Pen15 3-file repository X-ray">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <rect x="1" y="1" width="998" height="168" rx="12" fill="#ffffff" stroke="#ff9000" stroke-opacity="0.5" stroke-width="1.4"/>
+  <text x="24" y="30" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="900" fill="#ff9000">REPO X-RAY :: Antonio-Parada/pen15 (ENTIRE CODEBASE)</text>
+  <text x="976" y="30" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">3 FILES · ZERO DEPENDENCIES · 100% UNDERWHELMING</text>
+  <line x1="24" y1="42" x2="976" y2="42" stroke="#e2e8f0"/>
+
+  <!-- Row 1: pen15.sh -->
+  <text x="28" y="72" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#ff9000">├─ pen15.sh</text>
+  <text x="190" y="72" font-family="ui-monospace, monospace" font-size="12" fill="#475569">3-line bash wrapper that literally just runs python3</text>
+  <rect x="740" y="60" width="140" height="14" rx="7" fill="#e2e8f0"/>
+  <rect x="740" y="60" width="18" height="14" rx="7" fill="#db2777"/>
+  <text x="972" y="72" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#db2777">3 lines</text>
+
+  <!-- Row 2: pen15.py -->
+  <text x="28" y="108" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#b45309">├─ pen15.py</text>
+  <text x="190" y="108" font-family="ui-monospace, monospace" font-size="12" fill="#475569">reads pen15.md and prints it to stdout (soft | hard)</text>
+  <rect x="740" y="96" width="140" height="14" rx="7" fill="#e2e8f0"/>
+  <rect x="740" y="96" width="52" height="14" rx="7" fill="#b45309"/>
+  <text x="972" y="108" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#b45309">24 lines</text>
+
+  <!-- Row 3: pen15.md -->
+  <text x="28" y="144" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#0f172a">└─ pen15.md</text>
+  <text x="190" y="144" font-family="ui-monospace, monospace" font-size="12" fill="#475569">the entire 15 Laws of Penetration markdown concept</text>
+  <rect x="740" y="132" width="140" height="14" rx="7" fill="#e2e8f0"/>
+  <rect x="740" y="132" width="136" height="14" rx="7" fill="#ff9000"/>
+  <text x="972" y="144" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#ff9000">67 lines</text>
+</svg>

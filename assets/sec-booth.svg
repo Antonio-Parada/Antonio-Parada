@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 56" width="100%" height="56" role="img" aria-label="VIP BOOTH — BROKEN-RECORD DECK">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <rect x="1" y="1" width="998" height="54" rx="10" fill="#0d060d" stroke="#2c1a2c" stroke-width="1.2"/>
+  <rect x="1" y="1" width="6" height="54" rx="3" fill="#ff2a85"/>
+  <rect x="22" y="15" width="76" height="26" rx="6" fill="#ff2a85"/>
+  <text x="60" y="32" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="10.5" font-weight="900" fill="#000000">01 · AUDIO</text>
+  <text x="114" y="34" font-family="ui-sans-serif, sans-serif" font-size="18" font-weight="900" fill="#ffffff">VIP BOOTH — BROKEN-RECORD DECK</text>
+  <text x="978" y="33" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" fill="#a3a3a3">NEEDLE STUCK @ 00:14 · UNMUTABLE</text>
+</svg>

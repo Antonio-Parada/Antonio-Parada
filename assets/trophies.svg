@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 98" width="100%" height="98" role="img" aria-label="Satirical Trophy Shelf">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  
+    <rect x="8" y="8" width="236" height="82" rx="12" fill="#120712" stroke="#ff9000" stroke-width="1.3"/>
+    <text x="34" y="54" font-size="26">🏆</text>
+    <text x="72" y="44" font-family="ui-sans-serif, sans-serif" font-size="12" font-weight="900" fill="#ff9000">CERTIFIED PRINT()</text>
+    <text x="72" y="64" font-family="ui-monospace, monospace" font-size="11" fill="#a3a3a3">python3 stdout</text>
+    <rect x="256" y="8" width="236" height="82" rx="12" fill="#120712" stroke="#ffd166" stroke-width="1.3"/>
+    <text x="282" y="54" font-size="26">🥇</text>
+    <text x="320" y="44" font-family="ui-sans-serif, sans-serif" font-size="12" font-weight="900" fill="#ffd166">0 PROD INCIDENTS</text>
+    <text x="320" y="64" font-family="ui-monospace, monospace" font-size="11" fill="#a3a3a3">no ssh access</text>
+    <rect x="504" y="8" width="236" height="82" rx="12" fill="#120712" stroke="#ff2a85" stroke-width="1.3"/>
+    <text x="530" y="54" font-size="26">🎖️</text>
+    <text x="568" y="44" font-family="ui-sans-serif, sans-serif" font-size="12" font-weight="900" fill="#ff2a85">SURVIVED VIM</text>
+    <text x="568" y="64" font-family="ui-monospace, monospace" font-size="11" fill="#a3a3a3">via hard reboot</text>
+    <rect x="752" y="8" width="236" height="82" rx="12" fill="#120712" stroke="#ff9000" stroke-width="1.3"/>
+    <text x="778" y="54" font-size="26">💎</text>
+    <text x="816" y="44" font-family="ui-sans-serif, sans-serif" font-size="12" font-weight="900" fill="#ff9000">7,056 COMMITS</text>
+    <text x="816" y="64" font-family="ui-monospace, monospace" font-size="11" fill="#a3a3a3">minor bump v1.1</text>
+</svg>

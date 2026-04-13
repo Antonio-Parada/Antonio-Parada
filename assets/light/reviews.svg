@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 122" width="100%" height="122" role="img" aria-label="Satirical 5-star reviews">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  
+    <rect x="8" y="8" width="320" height="106" rx="12" fill="#ffffff" stroke="#ff9000" stroke-opacity="0.55" stroke-width="1.4">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3.5s" begin="0.0s" repeatCount="indefinite"/>
+    </rect>
+    <text x="26" y="34" font-family="ui-sans-serif, sans-serif" font-size="16" fill="#ff9000">★★★★★</text>
+    <text x="26" y="66" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#0f172a">"Could not exit Vim. 10/10."</text>
+    <text x="26" y="94" font-family="ui-monospace, monospace" font-size="11" fill="#475569">— Anonymous Terminal</text>
+    <rect x="340" y="8" width="320" height="106" rx="12" fill="#ffffff" stroke="#b45309" stroke-opacity="0.55" stroke-width="1.4">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3.5s" begin="0.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="358" y="34" font-family="ui-sans-serif, sans-serif" font-size="16" fill="#b45309">★★★★★</text>
+    <text x="358" y="66" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#0f172a">"Printed markdown once. Changed my life."</text>
+    <text x="358" y="94" font-family="ui-monospace, monospace" font-size="11" fill="#475569">— Senior Copy-Paster</text>
+    <rect x="672" y="8" width="320" height="106" rx="12" fill="#ffffff" stroke="#db2777" stroke-opacity="0.55" stroke-width="1.4">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3.5s" begin="1.0s" repeatCount="indefinite"/>
+    </rect>
+    <text x="690" y="34" font-family="ui-sans-serif, sans-serif" font-size="16" fill="#db2777">★☆☆☆☆</text>
+    <text x="690" y="66" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#0f172a">"The vinyl won't stop skipping at 00:14."</text>
+    <text x="690" y="94" font-family="ui-monospace, monospace" font-size="11" fill="#475569">— Neighbor in LA</text>
+</svg>

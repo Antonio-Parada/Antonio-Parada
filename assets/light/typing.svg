@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 54" width="100%" height="54" role="img" aria-label="Animated terminal command ticker">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <rect x="1" y="1" width="998" height="52" rx="10" fill="#ffffff" stroke="#db2777" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="22" cy="27" r="5" fill="#ff9000"/>
+  <circle cx="38" cy="27" r="5" fill="#db2777"/>
+  <circle cx="54" cy="27" r="5" fill="#b45309"/>
+  <rect x="72" y="15" width="38" height="24" rx="5" fill="#ff9000"/>
+  <text x="91" y="31" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="900" fill="#000000">LA</text>
+  <text x="122" y="32" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13.5" font-weight="800" fill="#ff9000">antonio:~$</text>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13.5" fill="#ffffff">
+    <text x="216" y="32" opacity="0">./pen15.sh soft  # 15 Laws of Penetration (0/15 gates — dry-run)
+      <animate attributeName="opacity" values="0;1;1;0;0;0;0" keyTimes="0;0.05;0.30;0.33;0.66;0.95;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+    <text x="216" y="32" opacity="0">./pen15.sh hard  # endless markdown loop because I forgot how to code
+      <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.33;0.36;0.38;0.63;0.66;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+    <text x="216" y="32" opacity="0">:q!  # please let me out of vim I have been here since 2023
+      <animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;0.66;0.68;0.70;0.72;0.96;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+  </g>
+  <rect x="968" y="17" width="10" height="20" rx="2" fill="#db2777">
+    <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+  </rect>
+</svg>
