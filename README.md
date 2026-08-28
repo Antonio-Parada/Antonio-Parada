@@ -31,7 +31,7 @@
 <!-- HARMONIZED BADGE RIBBON -->
 <p>
   <img src="https://img.shields.io/badge/LOC-LA-ff9000?style=for-the-badge&labelColor=000000" alt="Location: LA" />
-  <img src="https://img.shields.io/badge/RELEASE-v1.1.0%20(7%2C056%20commits)-ff9000?style=for-the-badge&labelColor=000000" alt="v1.1.0 minor bump" />
+  <img src="https://img.shields.io/badge/RELEASE-v1.1.0%20(9%2C001%20commits)-ff9000?style=for-the-badge&labelColor=000000" alt="v1.1.0 minor bump" />
   <img src="https://img.shields.io/badge/SKILLS-QUESTIONABLE-ff2a85?style=for-the-badge&labelColor=000000" alt="Tech Skills Questionable" />
   <a href="https://github.com/Antonio-Parada/pen15">
     <img src="https://img.shields.io/badge/Pen-15%20%E2%86%97-ff9000?style=for-the-badge&labelColor=000000" alt="Pen15: The 15 Laws of Penetration" />
@@ -137,7 +137,7 @@
 | **Executes anything** | ❌ Never | ❌ Still just prints markdown | ⚠️ Too often |
 | **Requires interactive TTY** | ❌ No | ✅ Conceptually 15× `"yes"` | 🤷 Usually |
 | **Endless terminal matrix** | ❌ Prints once | ✅ Loops forever | 🔁 Stuck at `00:14` |
-| **Files inspected** | [`pen15.sh`](https://github.com/Antonio-Parada/pen15/blob/main/pen15.sh) → [`pen15.py`](https://github.com/Antonio-Parada/pen15/blob/main/pen15.py) → [`pen15.md`](https://github.com/Antonio-Parada/pen15/blob/main/pen15.md) | Same 3 tiny files | 7,056 commits |
+| **Files inspected** | [`pen15.sh`](https://github.com/Antonio-Parada/pen15/blob/main/pen15.sh) → [`pen15.py`](https://github.com/Antonio-Parada/pen15/blob/main/pen15.py) → [`pen15.md`](https://github.com/Antonio-Parada/pen15/blob/main/pen15.md) | Same 3 tiny files | 9,001 commits |
 
 <br/>
 
@@ -257,7 +257,7 @@ flowchart LR
 | :--- | :--- |
 | **Base** | `LA` |
 | **Skill Level** | `Questionable (trying my best)` |
-| **Release** | `v1.0.0 → v1.1.0` *(7,056 commits)* |
+| **Release** | `v1.0.0 → v1.1.0` *(9,001 commits)* |
 | **Source Files** | [`pen15.md`](https://github.com/Antonio-Parada/pen15/blob/main/pen15.md) · [`pen15.py`](https://github.com/Antonio-Parada/pen15/blob/main/pen15.py) · [`pen15.sh`](https://github.com/Antonio-Parada/pen15/blob/main/pen15.sh) |
 
     </td>
@@ -295,7 +295,7 @@ flowchart LR
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/heatmap.svg" /><img alt="Contribution heatmap spelling PEN15" src="./assets/heatmap.svg" width="100%" /></picture>
   <br/><br/>
   <a href="https://github.com/Antonio-Parada/Antonio-Parada/commits/main">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/velocity.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/velocity.svg" /><img alt="Commit Velocity Chart — 7,056 commits" src="./assets/velocity.svg" width="100%" /></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/velocity.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/velocity.svg" /><img alt="Commit Velocity Chart — 9,001 commits" src="./assets/velocity.svg" width="100%" /></picture>
   </a>
   <br/><br/>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/incident-log.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/incident-log.svg" /><img alt="Live satirical incident log" src="./assets/incident-log.svg" width="100%" /></picture>
@@ -304,11 +304,11 @@ flowchart LR
 <br/>
 
 <details>
-  <summary><b>📋 Changelog — <code>v1.0.0 → v1.1.0</code> (7,056 commits · minor bump)</b></summary>
+  <summary><b>📋 Changelog — <code>v1.0.0 → v1.1.0</code> (9,001 commits · minor bump)</b></summary>
 
 - `feat:` added 33 custom animated SVGs to explain a 3-line bash script
 - `fix:` needle still stuck at `00:14` *(won't fix)*
-- `chore:` 7,054 README tweaks
+- `chore(pen15-graph):` 8,999 pixel commits across 52 dates (`2026-04-13` → `2026-08-28`)
 - `breaking:` none — it's literally a Markdown file
 
 </details>

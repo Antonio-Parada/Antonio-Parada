@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 186" width="100%" height="186" role="img" aria-label="Commit velocity chart: 7056 commits for a minor bump">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 186" width="100%" height="186" role="img" aria-label="Commit velocity chart: 9001 real commits for a minor bump">
   <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
   <defs>
     <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -8,7 +8,7 @@
   </defs>
   <rect x="1" y="1" width="998" height="184" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
   <text x="24" y="30" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="900" fill="#ff9000">COMMIT VELOCITY // v1.0.0 → v1.1.0 (MINOR BUMP)</text>
-  <text x="976" y="30" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#db2777">7,056 COMMITS · +0 REAL FEATURES</text>
+  <text x="976" y="30" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#db2777">9,001 COMMITS · chore(pen15-graph)</text>
 
   <!-- Gridlines -->
   <line x1="24" y1="62" x2="976" y2="62" stroke="#e2e8f0" stroke-dasharray="4 4"/>
@@ -27,8 +27,8 @@
   <circle cx="960" cy="48" r="3.5" fill="#0f172a"/>
 
   <g font-family="ui-monospace, monospace" font-size="11" fill="#475569">
-    <text x="30" y="168">v1.0.0 (initial typo)</text>
-    <text x="480" y="168" text-anchor="middle">6,999 README tweaks</text>
-    <text x="960" y="168" text-anchor="end" fill="#b45309">v1.1.0 (HEAD · 7,056)</text>
+    <text x="30" y="168">v1.0.0 (init painter)</text>
+    <text x="480" y="168" text-anchor="middle">8,999 PEN15 pixel commits</text>
+    <text x="960" y="168" text-anchor="end" fill="#b45309">v1.1.0 (HEAD · 9,001)</text>
   </g>
 </svg>
